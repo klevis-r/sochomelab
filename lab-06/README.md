@@ -161,7 +161,7 @@ Next thing to test was the auto-expiry. I waited 10 minutes after running hydra 
 
 ## 6. Mistakes and what I learned
 
-I learnt to always back up a config before changing it. In Part B I first typed the active-response block inside a comment, where Wazuh would've ignored it. I caught it before saving, but the backup was there if I needed to go back. I also learnt how to restart the Wazuh manager when it fails, and that the Wazuh server should be the first thing online.
+I learnt that backups are actually very useful, a misconfiguration that I made in Part B required me to go back, however I just loaded the backup and all was good. I also learnt how to restart the Wazuh manager when it fails, and that the Wazuh server should be the first thing online.
 
 ## 7. What I would do next
 
