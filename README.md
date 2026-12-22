@@ -27,7 +27,6 @@ Everything runs in VirtualBox on my laptop.
 | [Lab 05](lab-05/) | Patched company-srv01 (proved the new kernel was running), installed a Wazuh agent on it and got it Active. Then tested detection: failed SSH logins raised level 5 alerts, and a burst of them fired a level 10 brute-force alert tagged MITRE T1110. |
 | [Lab 06](lab-06/) | Checked that Wazuh extracts the attacker's IP from an SSH brute force, then built an active response that blocks it on the server's firewall for 10 minutes. Proved the block, the expiry and the re-block. |
 | [Lab 07](lab-07/) | Set up File Integrity Monitoring on company-srv01. Traced why nothing fired to a one-character typo in the path, fixed it, and got alerts for a file being created, changed and deleted. |
-| [Lab 07b](lab-07b/) | Pointed FIM at files attackers change to keep access, and wrote a custom Wazuh rule that raises a level 12 alert on a planted SSH key. Also found a detection gap: a new backdoor user only rates level 7. |
 
 ## Skills so far
 
@@ -42,10 +41,9 @@ Everything runs in VirtualBox on my laptop.
 - Patching Linux servers and installing Wazuh agents with systemd
 - Reading Wazuh alerts: rule levels, filters, correlation rules and MITRE ATT&CK mapping
 - Blocking an attacker automatically with Wazuh active response
-- File Integrity Monitoring, and writing custom Wazuh detection rules
-- Testing detections with simulated attacks and finding the gaps
+- Setting up and troubleshooting File Integrity Monitoring
 
 ## Next
-- Close the Lab 07b gap, so creating a user also raises a high-level alert
+- Write up Lab 07b: File Integrity Monitoring on files an attacker would touch, with a custom Wazuh rule
 - Write up Lab 05b, the first SSH brute force from Kali
 - Later: detecting an SSH brute-force attack with a Python script
